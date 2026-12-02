@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1662293107738640384",
+    "conversation_id": "2125372813653753986",
+    "created_at": "2026-11-25T00:37:11.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T01:37:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125388292057420146"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125388292057420146",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125372813653753986",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 眼镜控表示 不戴眼镜萌 戴眼镜超萌！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2125372760541257728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7XQ9daYAApXzY.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125372775439429632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7XR09acAAH93U.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125372789704310784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7XSqGbQAArthr.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125372802635317248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7XTaRawAA0_Y_.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662293107738640384",
+        "conversation_id": "2125372813653753986",
+        "created_at": "2026-11-25T00:37:11.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:37:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125388292057420146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125388292057420146",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125372813653753986",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 眼镜控表示 不戴眼镜萌 戴眼镜超萌！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125372760541257728",
+            "3_2125372775439429632",
+            "3_2125372789704310784",
+            "3_2125372802635317248"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "conversation_id": "2125372813653753986",
+        "created_at": "2026-11-24T23:35:40.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:35:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125372813653753986"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yDSkCfmH8g",
+              "end": 50,
+              "expanded_url": "https://x.com/hujisheng05/status/2125372813653753986/photo/1",
+              "media_key": "3_2125372760541257728",
+              "start": 27,
+              "url": "https://t.co/yDSkCfmH8g"
+            },
+            {
+              "display_url": "pic.x.com/yDSkCfmH8g",
+              "end": 50,
+              "expanded_url": "https://x.com/hujisheng05/status/2125372813653753986/photo/2",
+              "media_key": "3_2125372775439429632",
+              "start": 27,
+              "url": "https://t.co/yDSkCfmH8g"
+            },
+            {
+              "display_url": "pic.x.com/yDSkCfmH8g",
+              "end": 50,
+              "expanded_url": "https://x.com/hujisheng05/status/2125372813653753986/photo/3",
+              "media_key": "3_2125372789704310784",
+              "start": 27,
+              "url": "https://t.co/yDSkCfmH8g"
+            },
+            {
+              "display_url": "pic.x.com/yDSkCfmH8g",
+              "end": 50,
+              "expanded_url": "https://x.com/hujisheng05/status/2125372813653753986/photo/4",
+              "media_key": "3_2125372802635317248",
+              "start": 27,
+              "url": "https://t.co/yDSkCfmH8g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125372813653753986",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125372760541257728"
+          },
+          {
+            "media_key": "3_2125372775439429632"
+          },
+          {
+            "media_key": "3_2125372789704310784"
+          },
+          {
+            "media_key": "3_2125372802635317248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 382,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "炒个冷饭、米娜桑觉得我戴眼镜好看还是不戴眼镜好看🥺🥺 https://t.co/yDSkCfmH8g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2125388292057420146",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1795278817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1158,
+          "following_count": 1321,
+          "like_count": 43363,
+          "listed_count": 4,
+          "media_count": 920,
+          "tweet_count": 15158
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2125388113484951719",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2121246704053948833",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1795524952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 456,
+          "like_count": 3616,
+          "listed_count": 2,
+          "media_count": 53,
+          "tweet_count": 829
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

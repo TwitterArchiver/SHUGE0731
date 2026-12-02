@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1662293107738640384",
+    "conversation_id": "2124802907547566508",
+    "created_at": "2026-11-23T11:26:57.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:26:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124827036502155726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2109070655773966336",
+          "start": 0,
+          "username": "Judas66778964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124827036502155726",
+    "in_reply_to_user_id": "2109070655773966336",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124802907547566508",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Judas66778964 帅啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2124802871648731137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzQ9D5aQAEHjhp.jpg",
+        "width": 3165
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2124802888224649217",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzQ-BpasAEyjuL.jpg",
+        "width": 4096
+      },
+      {
+        "height": 980,
+        "media_key": "3_2124802900581068801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzQ-vrasAEH79L.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662293107738640384",
+        "conversation_id": "2124802907547566508",
+        "created_at": "2026-11-23T11:26:57.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:26:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124827036502155726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2109070655773966336",
+              "start": 0,
+              "username": "Judas66778964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124827036502155726",
+        "in_reply_to_user_id": "2109070655773966336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124802907547566508",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Judas66778964 帅啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124802871648731137",
+            "3_2124802888224649217",
+            "3_2124802900581068801"
+          ]
+        },
+        "author_id": "2109070655773966336",
+        "conversation_id": "2124802907547566508",
+        "created_at": "2026-11-23T09:51:04.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124802907547566508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/edezE0aBA3",
+              "end": 34,
+              "expanded_url": "https://x.com/Judas66778964/status/2124802907547566508/photo/1",
+              "media_key": "3_2124802871648731137",
+              "start": 11,
+              "url": "https://t.co/edezE0aBA3"
+            },
+            {
+              "display_url": "pic.x.com/edezE0aBA3",
+              "end": 34,
+              "expanded_url": "https://x.com/Judas66778964/status/2124802907547566508/photo/2",
+              "media_key": "3_2124802888224649217",
+              "start": 11,
+              "url": "https://t.co/edezE0aBA3"
+            },
+            {
+              "display_url": "pic.x.com/edezE0aBA3",
+              "end": 34,
+              "expanded_url": "https://x.com/Judas66778964/status/2124802907547566508/photo/3",
+              "media_key": "3_2124802900581068801",
+              "start": 11,
+              "url": "https://t.co/edezE0aBA3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124802907547566508",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124802871648731137"
+          },
+          {
+            "media_key": "3_2124802888224649217"
+          },
+          {
+            "media_key": "3_2124802900581068801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 101,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "hello gays https://t.co/edezE0aBA3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2124827036502155726",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1795278817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 1323,
+          "like_count": 43276,
+          "listed_count": 4,
+          "media_count": 918,
+          "tweet_count": 15106
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T00:00:35.000Z",
+        "description": "至真永恒的唯一爱刃 @blutpreis666\n精神分裂脑子不好一碰就死一点就炸低素质低学历低血糖高血压高耐药高中辍学｜思想的野裸，穿军装的维纳斯｜⚠️ #drugtwt ⚠️｜he/him｜我是DizzyRichter可以叫我枭儿｜我的新中国从来不是你们的中国 请自行察觉｜N世转生｜初始体 @CABR_Lies",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 85,
+                "start": 77,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 23,
+                "start": 10,
+                "username": "blutpreis666"
+              },
+              {
+                "end": 157,
+                "start": 147,
+                "username": "CABR_Lies"
+              }
+            ]
+          }
+        },
+        "id": "2109070655773966336",
+        "is_identity_verified": false,
+        "location": "庸念多愁的故乡",
+        "most_recent_tweet_id": "2124825592076136651",
+        "name": "新中国第一毒枭𝐃𝐢𝐳𝐳𝐲𝟒𝟔𝟐𝟎𝟓𝟖",
+        "pinned_tweet_id": "2116233774484845000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109070655773966336/1792294443",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122532069666639873/UehMsrHF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 38,
+          "like_count": 1360,
+          "listed_count": 2,
+          "media_count": 105,
+          "tweet_count": 906
+        },
+        "url": "",
+        "username": "Judas66778964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

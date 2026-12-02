@@ -1,0 +1,642 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1662293107738640384",
+    "conversation_id": "2121160018380927337",
+    "created_at": "2026-11-13T08:35:32.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T09:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121160018380927337"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tweetsofhamste…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/tweetsofhamster/status/2121135616343810209",
+          "start": 13,
+          "url": "https://t.co/cr6FvFPUlW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121160018380927337",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121135616343810209",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "为什么这里有超过四张照片 https://t.co/cr6FvFPUlW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2121135508525137920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JgbobwAAvIXs.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135513474314242",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JguEaMAIQLLL.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135518931099648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JhCZaIAA2Qp9.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135524048240640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JhVdbgAAzo_e.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135529446215680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JhpkaEAAtH8-.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135535477653504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JiACagAAixoY.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135540343099392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JiSKbUAAPtuo.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135545426518017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JilGaIAEjdxC.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135550568828928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Ji4QbkAAgQhz.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135555773952000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JjLpbcAAySxA.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135562627452929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JjlLbkAE5734.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135567970963456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Jj5FbEAASRun.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135573100564480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JkMMakAA1ryt.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135579161378816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JkixbQAAuxta.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135584412569600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Jk2VaEAAJclD.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135589378732032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JlI1bsAAXlMy.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135594348912640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JlbWaoAAJrKC.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135600950808576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Jlz8bkAA5Weq.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135606109724673",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JmHKaYAEQien.jpg",
+        "width": 153
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121135611608477696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_JmbpasAAlIC2.jpg",
+        "width": 153
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662293107738640384",
+        "conversation_id": "2121160018380927337",
+        "created_at": "2026-11-13T08:35:32.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121160018380927337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tweetsofhamste…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/tweetsofhamster/status/2121135616343810209",
+              "start": 13,
+              "url": "https://t.co/cr6FvFPUlW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121160018380927337",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121135616343810209",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么这里有超过四张照片 https://t.co/cr6FvFPUlW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121135508525137920",
+            "3_2121135513474314242",
+            "3_2121135518931099648",
+            "3_2121135524048240640",
+            "3_2121135529446215680",
+            "3_2121135535477653504",
+            "3_2121135540343099392",
+            "3_2121135545426518017",
+            "3_2121135550568828928",
+            "3_2121135555773952000",
+            "3_2121135562627452929",
+            "3_2121135567970963456",
+            "3_2121135573100564480",
+            "3_2121135579161378816",
+            "3_2121135584412569600",
+            "3_2121135589378732032",
+            "3_2121135594348912640",
+            "3_2121135600950808576",
+            "3_2121135606109724673",
+            "3_2121135611608477696"
+          ]
+        },
+        "author_id": "1756337790760124416",
+        "conversation_id": "2121135616343810209",
+        "created_at": "2026-11-13T06:58:34.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:58:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121135616343810209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/1",
+              "media_key": "3_2121135508525137920",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/2",
+              "media_key": "3_2121135513474314242",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/3",
+              "media_key": "3_2121135518931099648",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/4",
+              "media_key": "3_2121135524048240640",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/5",
+              "media_key": "3_2121135529446215680",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/6",
+              "media_key": "3_2121135535477653504",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/7",
+              "media_key": "3_2121135540343099392",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/8",
+              "media_key": "3_2121135545426518017",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/9",
+              "media_key": "3_2121135550568828928",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/10",
+              "media_key": "3_2121135555773952000",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/11",
+              "media_key": "3_2121135562627452929",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/12",
+              "media_key": "3_2121135567970963456",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/13",
+              "media_key": "3_2121135573100564480",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/14",
+              "media_key": "3_2121135579161378816",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/15",
+              "media_key": "3_2121135584412569600",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/16",
+              "media_key": "3_2121135589378732032",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/17",
+              "media_key": "3_2121135594348912640",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/18",
+              "media_key": "3_2121135600950808576",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/19",
+              "media_key": "3_2121135606109724673",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            },
+            {
+              "display_url": "pic.x.com/4eyfRIIOnM",
+              "end": 25,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2121135616343810209/photo/20",
+              "media_key": "3_2121135611608477696",
+              "start": 2,
+              "url": "https://t.co/4eyfRIIOnM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121135616343810209",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2121135508525137920"
+          },
+          {
+            "media_key": "3_2121135513474314242"
+          },
+          {
+            "media_key": "3_2121135518931099648"
+          },
+          {
+            "media_key": "3_2121135524048240640"
+          },
+          {
+            "media_key": "3_2121135529446215680"
+          },
+          {
+            "media_key": "3_2121135535477653504"
+          },
+          {
+            "media_key": "3_2121135540343099392"
+          },
+          {
+            "media_key": "3_2121135545426518017"
+          },
+          {
+            "media_key": "3_2121135550568828928"
+          },
+          {
+            "media_key": "3_2121135555773952000"
+          },
+          {
+            "media_key": "3_2121135562627452929"
+          },
+          {
+            "media_key": "3_2121135567970963456"
+          },
+          {
+            "media_key": "3_2121135573100564480"
+          },
+          {
+            "media_key": "3_2121135579161378816"
+          },
+          {
+            "media_key": "3_2121135584412569600"
+          },
+          {
+            "media_key": "3_2121135589378732032"
+          },
+          {
+            "media_key": "3_2121135594348912640"
+          },
+          {
+            "media_key": "3_2121135600950808576"
+          },
+          {
+            "media_key": "3_2121135606109724673"
+          },
+          {
+            "media_key": "3_2121135611608477696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 16297,
+          "like_count": 758,
+          "quote_count": 29,
+          "reply_count": 2,
+          "retweet_count": 303
+        },
+        "reply_settings": "everyone",
+        "text": "😠 https://t.co/4eyfRIIOnM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2121160018380927337",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1794400301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 1308,
+          "like_count": 42296,
+          "listed_count": 4,
+          "media_count": 905,
+          "tweet_count": 14710
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T15:22:51.000Z",
+        "description": "Tweets all things mouse hamster!",
+        "id": "1756337790760124416",
+        "is_identity_verified": false,
+        "location": "🐹",
+        "most_recent_tweet_id": "2121159306230034803",
+        "name": "Tweets Of Hamster",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756337790760124416/1766669685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913121909853868032/Az1xvA7Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117301,
+          "following_count": 51,
+          "like_count": 31743,
+          "listed_count": 350,
+          "media_count": 23042,
+          "tweet_count": 25315
+        },
+        "url": "",
+        "username": "TweetsOfHamster",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

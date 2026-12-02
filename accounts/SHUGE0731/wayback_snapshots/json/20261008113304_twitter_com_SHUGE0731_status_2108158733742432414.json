@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107931300090843136"
+      ],
+      "media_source_tweet_id": [
+        "2107931317279097121"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108158733742432414",
+    "created_at": "2026-10-08T11:33:04.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:33:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108158733742432414"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1165367880986386432",
+          "start": 3,
+          "username": "alfdefolf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0mzVxuMh7o",
+          "end": 38,
+          "expanded_url": "https://x.com/alfdefolf/status/2107931317279097121/video/1",
+          "media_key": "13_2107931300090843136",
+          "start": 15,
+          "url": "https://t.co/0mzVxuMh7o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108158733742432414",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2107931300090843136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 362
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107931317279097121",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @alfdefolf: https://t.co/0mzVxuMh7o"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4668,
+        "height": 1280,
+        "media_key": "13_2107931300090843136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107931300090843136/img/D_eeqayx0EuuNIsU.jpg",
+        "public_metrics": {
+          "view_count": 11858
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931300090843136/vid/avc1/320x568/3dKZwId-Hg7pPFpp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931300090843136/vid/avc1/480x852/TlARZPlnAmUst4ZO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931300090843136/vid/avc1/720x1280/ikydWhwMVygS5HDn.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107931300090843136/pl/Qj_1gGXORxGnhHzC.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107931300090843136"
+          ],
+          "media_source_tweet_id": [
+            "2107931317279097121"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108158733742432414",
+        "created_at": "2026-10-08T11:33:04.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:33:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108158733742432414"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1165367880986386432",
+              "start": 3,
+              "username": "alfdefolf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0mzVxuMh7o",
+              "end": 38,
+              "expanded_url": "https://x.com/alfdefolf/status/2107931317279097121/video/1",
+              "media_key": "13_2107931300090843136",
+              "start": 15,
+              "url": "https://t.co/0mzVxuMh7o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108158733742432414",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2107931300090843136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 362
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107931317279097121",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @alfdefolf: https://t.co/0mzVxuMh7o"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107931300090843136"
+          ]
+        },
+        "author_id": "1165367880986386432",
+        "conversation_id": "2107931317279097121",
+        "created_at": "2026-10-07T20:29:24.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T21:29:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107931317279097121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0mzVxuMh7o",
+              "end": 23,
+              "expanded_url": "https://x.com/alfdefolf/status/2107931317279097121/video/1",
+              "media_key": "13_2107931300090843136",
+              "start": 0,
+              "url": "https://t.co/0mzVxuMh7o"
+            },
+            {
+              "display_url": "x.com/alfdefolf/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/alfdefolf/status/2107364686794559833",
+              "start": 24,
+              "url": "https://t.co/lCbBMdADqc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107931317279097121",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2107931300090843136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 283,
+          "impression_count": 23096,
+          "like_count": 3352,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 362
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107364686794559833",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/0mzVxuMh7o https://t.co/lCbBMdADqc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh负面内容&日常全是废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover & master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 107,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 137,
+                "start": 126,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTt5a2"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2108158733742432414",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1719297767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1122,
+          "following_count": 1299,
+          "like_count": 40365,
+          "listed_count": 4,
+          "media_count": 853,
+          "tweet_count": 13934
+        },
+        "url": "https://t.co/ApKveTt5a2",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-24T20:58:59.000Z",
+        "description": "artist (allegedly) & walking grimsley encyclopedia",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "alfdefolf.straw.page",
+                "end": 23,
+                "expanded_url": "https://alfdefolf.straw.page",
+                "start": 0,
+                "url": "https://t.co/OBHB5IoPgv"
+              }
+            ]
+          }
+        },
+        "id": "1165367880986386432",
+        "is_identity_verified": false,
+        "location": "he/him 19",
+        "most_recent_tweet_id": "2108076808654696945",
+        "name": "louis 🍉",
+        "pinned_tweet_id": "2056518371873587203",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1165367880986386432/1760531599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073023626505326592/ZMNhUU6v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23718,
+          "following_count": 983,
+          "like_count": 169820,
+          "listed_count": 70,
+          "media_count": 10128,
+          "tweet_count": 41341
+        },
+        "url": "https://t.co/OBHB5IoPgv",
+        "username": "alfdefolf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

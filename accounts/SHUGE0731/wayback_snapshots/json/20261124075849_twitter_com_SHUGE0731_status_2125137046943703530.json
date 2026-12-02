@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1608581616644898819"
+      ],
+      "media_source_tweet_id": [
+        "1608581752754425862"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "conversation_id": "2125137046943703530",
+    "created_at": "2026-11-24T07:58:49.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:58:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125137046943703530"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1469703994402615305",
+          "start": 3,
+          "username": "beauAteU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ca9wA2CkN1",
+          "end": 67,
+          "expanded_url": "https://x.com/Iandmineboy/status/1608581752754425862/video/1",
+          "media_key": "7_1608581616644898819",
+          "start": 44,
+          "url": "https://t.co/ca9wA2CkN1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125137046943703530",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "7_1608581616644898819"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 979
+    },
+    "referenced_tweets": [
+      {
+        "id": "1608581752754425862",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @beauAteU: goretwt shtwt 988twt styrotwt https://t.co/ca9wA2CkN1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24287,
+        "height": 720,
+        "media_key": "7_1608581616644898819",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1608581616644898819/pu/img/zW2h6pXxfBNKfr3U.jpg",
+        "public_metrics": {
+          "view_count": 35981
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1608581616644898819/pu/vid/480x270/Vbssatysf0y-RrYm.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1608581616644898819/pu/vid/640x360/KkEBT6TiWrltrNgz.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1608581616644898819/pu/vid/1280x720/Kx_jAn_GOztyryLG.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1608581616644898819/pu/pl/KSSF6I5I5marcgoA.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1608581616644898819"
+          ],
+          "media_source_tweet_id": [
+            "1608581752754425862"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "conversation_id": "2125137046943703530",
+        "created_at": "2026-11-24T07:58:49.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:58:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125137046943703530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1469703994402615305",
+              "start": 3,
+              "username": "beauAteU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ca9wA2CkN1",
+              "end": 67,
+              "expanded_url": "https://x.com/Iandmineboy/status/1608581752754425862/video/1",
+              "media_key": "7_1608581616644898819",
+              "start": 44,
+              "url": "https://t.co/ca9wA2CkN1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125137046943703530",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "7_1608581616644898819"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 979
+        },
+        "referenced_tweets": [
+          {
+            "id": "1608581752754425862",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @beauAteU: goretwt shtwt 988twt styrotwt https://t.co/ca9wA2CkN1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1608581616644898819"
+          ]
+        },
+        "author_id": "1469703994402615305",
+        "conversation_id": "1608581752754425862",
+        "created_at": "2022-12-29T21:52:30.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2022-12-29T22:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1608581752754425862"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ca9wA2CkN1",
+              "end": 53,
+              "expanded_url": "https://x.com/Iandmineboy/status/1608581752754425862/video/1",
+              "media_key": "7_1608581616644898819",
+              "start": 30,
+              "url": "https://t.co/ca9wA2CkN1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1608581752754425862",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "7_1608581616644898819"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1504,
+          "impression_count": 62644,
+          "like_count": 4574,
+          "quote_count": 29,
+          "reply_count": 54,
+          "retweet_count": 979
+        },
+        "reply_settings": "everyone",
+        "text": "goretwt shtwt 988twt styrotwt https://t.co/ca9wA2CkN1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2125137046943703530",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1795278817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1157,
+          "following_count": 1322,
+          "like_count": 43321,
+          "listed_count": 4,
+          "media_count": 919,
+          "tweet_count": 15122
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-11T16:22:22.000Z",
+        "description": "한국어를 배우고 있습니다 #isfj    ᶻ 𝘇 𐰁 !   —–  unhinged  and  Not  srry  ☆",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 19,
+                "start": 14,
+                "tag": "isfj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "curiouscat.live/ymmycola",
+                "end": 23,
+                "expanded_url": "https://curiouscat.live/ymmycola",
+                "start": 0,
+                "url": "https://t.co/4uV0Zil96a"
+              }
+            ]
+          }
+        },
+        "id": "1469703994402615305",
+        "is_identity_verified": false,
+        "location": "itheshe 17",
+        "most_recent_tweet_id": "1751472770586669058",
+        "name": "☆૮꒰•༝ •。꒱ა",
+        "pinned_tweet_id": "1691276128600641536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1469703994402615305/1692066119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1691235654108094464/SNloTOqR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2025,
+          "following_count": 46,
+          "like_count": 1708,
+          "listed_count": 3,
+          "media_count": 316,
+          "tweet_count": 1731
+        },
+        "url": "https://t.co/4uV0Zil96a",
+        "username": "beauAteU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

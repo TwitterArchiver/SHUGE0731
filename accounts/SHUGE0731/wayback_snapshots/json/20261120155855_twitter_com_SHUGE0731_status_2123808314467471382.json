@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123757107321458689"
+      ],
+      "media_source_tweet_id": [
+        "2123757111981264981"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "conversation_id": "2123808314467471382",
+    "created_at": "2026-11-20T15:58:55.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T16:58:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123808314467471382"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1788912265166716928",
+          "start": 3,
+          "username": "kohaito7915"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GZ6nF7aagk",
+          "end": 48,
+          "expanded_url": "https://x.com/kohaito7915/status/2123757111981264981/photo/1",
+          "media_key": "3_2123757107321458689",
+          "start": 25,
+          "url": "https://t.co/GZ6nF7aagk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123808314467471382",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123757107321458689"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123757111981264981",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kohaito7915: ドアップえへへ https://t.co/GZ6nF7aagk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 907,
+        "media_key": "3_2123757107321458689",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkZ1kMbUAE-998.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123757107321458689"
+          ],
+          "media_source_tweet_id": [
+            "2123757111981264981"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "conversation_id": "2123808314467471382",
+        "created_at": "2026-11-20T15:58:55.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:58:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123808314467471382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1788912265166716928",
+              "start": 3,
+              "username": "kohaito7915"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GZ6nF7aagk",
+              "end": 48,
+              "expanded_url": "https://x.com/kohaito7915/status/2123757111981264981/photo/1",
+              "media_key": "3_2123757107321458689",
+              "start": 25,
+              "url": "https://t.co/GZ6nF7aagk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123808314467471382",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123757107321458689"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123757111981264981",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kohaito7915: ドアップえへへ https://t.co/GZ6nF7aagk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123757107321458689"
+          ]
+        },
+        "author_id": "1788912265166716928",
+        "conversation_id": "2123757111981264981",
+        "created_at": "2026-11-20T12:35:27.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:35:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123757111981264981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GZ6nF7aagk",
+              "end": 31,
+              "expanded_url": "https://x.com/kohaito7915/status/2123757111981264981/photo/1",
+              "media_key": "3_2123757107321458689",
+              "start": 8,
+              "url": "https://t.co/GZ6nF7aagk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123757111981264981",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123757107321458689"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 6812,
+          "like_count": 876,
+          "quote_count": 4,
+          "reply_count": 5,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "ドアップえへへ https://t.co/GZ6nF7aagk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2123808314467471382",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1794400301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1134,
+          "following_count": 1312,
+          "like_count": 42940,
+          "listed_count": 4,
+          "media_count": 916,
+          "tweet_count": 14975
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T12:41:54.000Z",
+        "description": "セキセイインコのハク(R6.12/27🌈)・オカオカメインコのゼロス・ゼロスの弟子のオカメインコ天羽(てんう)・ハリネズミのエレオ(R7.4/2🌈)",
+        "id": "1788912265166716928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123757111981264981",
+        "name": "父ちゃん(コハ)",
+        "pinned_tweet_id": "2017709154333520182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788912265166716928/1784561421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109279299442540544/8tQUctea_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3275,
+          "following_count": 1393,
+          "like_count": 79887,
+          "listed_count": 15,
+          "media_count": 3285,
+          "tweet_count": 16865
+        },
+        "url": "",
+        "username": "kohaito7915",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123897842020593664"
+      ],
+      "media_source_tweet_id": [
+        "2124004883967926761"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "conversation_id": "2124433469048807460",
+    "created_at": "2026-11-22T09:23:03.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T10:23:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124433469048807460"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "923897152769736706",
+          "start": 3,
+          "username": "Aaaani0607"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/s7wTI3zVKU",
+          "end": 44,
+          "expanded_url": "https://x.com/Aaaani0607/status/2124004883967926761/photo/1",
+          "media_key": "3_2123897842020593664",
+          "start": 21,
+          "url": "https://t.co/s7wTI3zVKU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124433469048807460",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123897842020593664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2193
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124004883967926761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aaaani0607: 蒼崎青子 https://t.co/s7wTI3zVKU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1468,
+        "media_key": "3_2123897842020593664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXmZ1ZzbMAAQ2Ca.jpg",
+        "width": 2167
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123897842020593664"
+          ],
+          "media_source_tweet_id": [
+            "2124004883967926761"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "conversation_id": "2124433469048807460",
+        "created_at": "2026-11-22T09:23:03.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124433469048807460"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "923897152769736706",
+              "start": 3,
+              "username": "Aaaani0607"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s7wTI3zVKU",
+              "end": 44,
+              "expanded_url": "https://x.com/Aaaani0607/status/2124004883967926761/photo/1",
+              "media_key": "3_2123897842020593664",
+              "start": 21,
+              "url": "https://t.co/s7wTI3zVKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124433469048807460",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123897842020593664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2193
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124004883967926761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aaaani0607: 蒼崎青子 https://t.co/s7wTI3zVKU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123897842020593664"
+          ]
+        },
+        "author_id": "923897152769736706",
+        "conversation_id": "2124004883967926761",
+        "created_at": "2026-11-21T05:00:01.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124004883967926761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s7wTI3zVKU",
+              "end": 28,
+              "expanded_url": "https://x.com/Aaaani0607/status/2124004883967926761/photo/1",
+              "media_key": "3_2123897842020593664",
+              "start": 5,
+              "url": "https://t.co/s7wTI3zVKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124004883967926761",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123897842020593664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1995,
+          "impression_count": 125912,
+          "like_count": 16054,
+          "quote_count": 11,
+          "reply_count": 5,
+          "retweet_count": 2193
+        },
+        "reply_settings": "everyone",
+        "text": "蒼崎青子 https://t.co/s7wTI3zVKU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2124433469048807460",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1795278817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 1320,
+          "like_count": 43126,
+          "listed_count": 4,
+          "media_count": 918,
+          "tweet_count": 15062
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-27T13:00:21.000Z",
+        "description": "好きなの描いてます。",
+        "id": "923897152769736706",
+        "is_identity_verified": false,
+        "location": "好きな作品の仕事したい。",
+        "most_recent_tweet_id": "2124004883967926761",
+        "name": "あに",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/923897152769736706/1739177644",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048408558635782144/RTB7-_u7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9527,
+          "following_count": 301,
+          "like_count": 636,
+          "listed_count": 91,
+          "media_count": 139,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "Aaaani0607",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

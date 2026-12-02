@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1845959991104360450"
+      ],
+      "media_source_tweet_id": [
+        "1845960052785795490"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122095764503683385",
+    "created_at": "2026-11-15T22:33:51.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T23:33:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122095764503683385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1662293107738640384",
+          "start": 3,
+          "username": "SHUGE0731"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BAPjxvg09x",
+          "end": 38,
+          "expanded_url": "https://x.com/SHUGE0731/status/1845960052785795490/video/1",
+          "media_key": "7_1845959991104360450",
+          "start": 15,
+          "url": "https://t.co/BAPjxvg09x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122095764503683385",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "7_1845959991104360450"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "1845960052785795490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SHUGE0731: https://t.co/BAPjxvg09x"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60567,
+        "height": 476,
+        "media_key": "7_1845959991104360450",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1845959991104360450/pu/img/j7HaEON08ZpVQfQz.jpg",
+        "public_metrics": {
+          "view_count": 17
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1845959991104360450/pu/vid/avc1/486x270/hskFxsz5YazyqrV1.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1845959991104360450/pu/vid/avc1/860x476/dL2flbfUZ13d7alM.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1845959991104360450/pu/pl/Fmi7SzxfWvFtyOfQ.m3u8?tag=12"
+          }
+        ],
+        "width": 860
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1845959991104360450"
+          ],
+          "media_source_tweet_id": [
+            "1845960052785795490"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122095764503683385",
+        "created_at": "2026-11-15T22:33:51.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T23:33:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122095764503683385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1662293107738640384",
+              "start": 3,
+              "username": "SHUGE0731"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BAPjxvg09x",
+              "end": 38,
+              "expanded_url": "https://x.com/SHUGE0731/status/1845960052785795490/video/1",
+              "media_key": "7_1845959991104360450",
+              "start": 15,
+              "url": "https://t.co/BAPjxvg09x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122095764503683385",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1845959991104360450"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1845960052785795490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SHUGE0731: https://t.co/BAPjxvg09x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1845959991104360450"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "conversation_id": "1845960052785795490",
+        "created_at": "2024-10-14T22:49:07.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2024-10-14T23:49:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1845960052785795490"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BAPjxvg09x",
+              "end": 23,
+              "expanded_url": "https://x.com/SHUGE0731/status/1845960052785795490/video/1",
+              "media_key": "7_1845959991104360450",
+              "start": 0,
+              "url": "https://t.co/BAPjxvg09x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1845960052785795490",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1845959991104360450"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 322,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/BAPjxvg09x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2122095764503683385",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1794400301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 1312,
+          "like_count": 42503,
+          "listed_count": 4,
+          "media_count": 907,
+          "tweet_count": 14790
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

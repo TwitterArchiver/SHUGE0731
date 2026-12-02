@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109451975389753344"
+      ],
+      "media_source_tweet_id": [
+        "2109451983853904229"
+      ]
+    },
+    "author_id": "1662293107738640384",
+    "conversation_id": "2109655797613711812",
+    "created_at": "2026-10-12T14:41:52.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T15:41:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109655797613711812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "124377629",
+          "start": 3,
+          "username": "rabbitcapsule"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EcsI73IRWc",
+          "end": 44,
+          "expanded_url": "https://x.com/rabbitcapsule/status/2109451983853904229/photo/1",
+          "media_key": "3_2109451975389753344",
+          "start": 21,
+          "url": "https://t.co/EcsI73IRWc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109655797613711812",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2109451975389753344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 480
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109451983853904229",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rabbitcapsule: ♂ https://t.co/EcsI73IRWc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109451975389753344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZHZS_aMAAWpnU.jpg",
+        "width": 1242
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109451975389753344"
+          ],
+          "media_source_tweet_id": [
+            "2109451983853904229"
+          ]
+        },
+        "author_id": "1662293107738640384",
+        "conversation_id": "2109655797613711812",
+        "created_at": "2026-10-12T14:41:52.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109655797613711812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "124377629",
+              "start": 3,
+              "username": "rabbitcapsule"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EcsI73IRWc",
+              "end": 44,
+              "expanded_url": "https://x.com/rabbitcapsule/status/2109451983853904229/photo/1",
+              "media_key": "3_2109451975389753344",
+              "start": 21,
+              "url": "https://t.co/EcsI73IRWc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109655797613711812",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109451975389753344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 480
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109451983853904229",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rabbitcapsule: ♂ https://t.co/EcsI73IRWc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109451975389753344"
+          ]
+        },
+        "author_id": "124377629",
+        "conversation_id": "2109451983853904229",
+        "created_at": "2026-10-12T01:11:59.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:11:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109451983853904229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EcsI73IRWc",
+              "end": 25,
+              "expanded_url": "https://x.com/rabbitcapsule/status/2109451983853904229/photo/1",
+              "media_key": "3_2109451975389753344",
+              "start": 2,
+              "url": "https://t.co/EcsI73IRWc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109451983853904229",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109451975389753344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 887,
+          "impression_count": 55022,
+          "like_count": 5343,
+          "quote_count": 9,
+          "reply_count": 2,
+          "retweet_count": 480
+        },
+        "reply_settings": "everyone",
+        "text": "♂ https://t.co/EcsI73IRWc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh负面内容&日常全是废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover & master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 107,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 137,
+                "start": 126,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTt5a2"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2109655797613711812",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1719297767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1121,
+          "following_count": 1298,
+          "like_count": 40675,
+          "listed_count": 4,
+          "media_count": 862,
+          "tweet_count": 14042
+        },
+        "url": "https://t.co/ApKveTt5a2",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-03-19T06:02:41.000Z",
+        "description": "イラストレーターVtuber(modeler →@panyaninaru_)◻︎担当Vtuber(https://t.co/YxALo1ZrEC)◻︎ご依頼はメールにてお願い致します。現在最短2026年10月末納品です。✉️→ rabbitcapsule@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "panyaninaru_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/rabbitcapsule",
+                "end": 72,
+                "expanded_url": "https://lit.link/rabbitcapsule",
+                "start": 49,
+                "url": "https://t.co/YxALo1ZrEC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/232669",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/232669",
+                "start": 0,
+                "url": "https://t.co/lOF0PrifMs"
+              }
+            ]
+          }
+        },
+        "id": "124377629",
+        "is_identity_verified": false,
+        "location": "ドール垢@annoanodoll",
+        "most_recent_tweet_id": "2109507190855958933",
+        "name": "あんのあーの🐰",
+        "pinned_tweet_id": "1941866982699061525",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/124377629/1777387030",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085273995906326528/n4x3n0_3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152268,
+          "following_count": 1819,
+          "like_count": 14883,
+          "listed_count": 1566,
+          "media_count": 550,
+          "tweet_count": 23545
+        },
+        "url": "https://t.co/lOF0PrifMs",
+        "username": "rabbitcapsule",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

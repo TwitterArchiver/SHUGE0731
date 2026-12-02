@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1662293107738640384",
+    "conversation_id": "2113946980116545927",
+    "created_at": "2026-11-30T08:49:34.000Z",
+    "display_text_range": [
+      24,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T09:49:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127324144421507156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1234682360060354560",
+          "start": 0,
+          "username": "ValenceTop"
+        },
+        {
+          "end": 23,
+          "id": "1754774517594181632",
+          "start": 12,
+          "username": "ValenceLab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127324144421507156",
+    "in_reply_to_user_id": "1234682360060354560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113946980116545927",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ValenceTop @ValenceLab wk 牢瓦您什么时候被狙了 才看到😭😱"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [ValenceLab].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "ValenceLab",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "ValenceLab"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662293107738640384",
+        "conversation_id": "2113946980116545927",
+        "created_at": "2026-11-30T08:49:34.000Z",
+        "display_text_range": [
+          24,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T09:49:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127324144421507156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1234682360060354560",
+              "start": 0,
+              "username": "ValenceTop"
+            },
+            {
+              "end": 23,
+              "id": "1754774517594181632",
+              "start": 12,
+              "username": "ValenceLab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127324144421507156",
+        "in_reply_to_user_id": "1234682360060354560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113946980116545927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ValenceTop @ValenceLab wk 牢瓦您什么时候被狙了 才看到😭😱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1234682360060354560",
+        "conversation_id": "2113946980116545927",
+        "created_at": "2026-10-24T10:53:29.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T11:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113946980116545927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1754774517594181632",
+              "start": 10,
+              "username": "ValenceLab"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Akinoyo_desu/s…",
+              "end": 124,
+              "expanded_url": "https://twitter.com/Akinoyo_desu/status/1992482113288057078",
+              "start": 101,
+              "url": "https://t.co/3yQ35oflHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113946980116545927",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2804,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "1992482113288057078",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "上一世，我的大号  @ValenceLab，意外陨落，一切像被强制清空。\n但真正的我并没有随之消失，而是在废墟里重启、更新、重写自己。\n这一世，我以本体归来，把上一世遗失的权柄与声音，一件不落地夺回。 https://t.co/3yQ35oflHP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T03:02:29.000Z",
+        "description": "⚠️od/sh&废话｜可以叫我洋流&Asuka｜鹦鹉叫uno（2024.12.20-2026.7.17）｜请跟我聊天｜超级社恐但是谢谢你们｜欢迎眼熟互fo｜🚪20 ｜ lover&master @Dorcus10031 ｜ 小号防炸@KafKa89640 ｜ 提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 97,
+                "username": "Dorcus10031"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "KafKa89640"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sccs49966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sccs49966",
+                "start": 0,
+                "url": "https://t.co/ApKveTtCZA"
+              }
+            ]
+          }
+        },
+        "id": "1662293107738640384",
+        "is_identity_verified": false,
+        "location": "马孔多下雨了",
+        "most_recent_tweet_id": "2127324144421507156",
+        "name": "Stargazer 8964（低浮上）",
+        "pinned_tweet_id": "2033146101042413609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662293107738640384/1795278817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761971923423256577/b3pIeFC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1156,
+          "following_count": 1323,
+          "like_count": 43765,
+          "listed_count": 3,
+          "media_count": 926,
+          "tweet_count": 15318
+        },
+        "url": "https://t.co/ApKveTtCZA",
+        "username": "SHUGE0731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-03T03:30:10.000Z",
+        "description": "我只是一只野生瓦楞斯∥官方论坛 https://t.co/SZ6XGziucn ∥在深山模仿古猿的神秘露营爱好者⛺∥神厨小瓦楞斯∥新群组链接↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Valence.top",
+                "end": 39,
+                "expanded_url": "http://Valence.top",
+                "start": 16,
+                "url": "https://t.co/SZ6XGziucn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ValenceLab_Sph…",
+                "end": 23,
+                "expanded_url": "https://t.me/ValenceLab_Sphere",
+                "start": 0,
+                "url": "https://t.co/sqaGA5B4Gh"
+              }
+            ]
+          }
+        },
+        "id": "1234682360060354560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127314406019309680",
+        "name": "𝗩𝗮𝗹𝗲𝗻𝗰𝗲瓦楞斯",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1234682360060354560/1792725743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113471064403795968/tdvM7twt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 99,
+          "like_count": 32,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 81
+        },
+        "url": "https://t.co/sqaGA5B4Gh",
+        "username": "ValenceTop",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
